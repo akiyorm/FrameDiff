@@ -6,6 +6,12 @@
 
 FrameDiff is a Windows app for visually comparing images and videos. Use it to review different exports, compression settings, or versions of the same file.
 
+## Preview
+
+![FrameDiff comparing Grand Teton and Yosemite side by side at 76% zoom](assets/screenshots/framediff-preview.jpg)
+
+Public domain photos by M. Nall (National Park Service) and Ted Wakabayashi. [Grand Teton](https://commons.wikimedia.org/wiki/File:Snake_River_Overlook_(54485399761).jpg) · [Yosemite](https://commons.wikimedia.org/wiki/File:Tunnel_view,_Yosemite.jpg)
+
 ## What it does
 
 - Shows multiple files side by side, stacked, or in tabs. Wipe mode lets you drag a divider between two files.
