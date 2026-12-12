@@ -37,6 +37,3 @@ rapor*.txt
 /Self
 *.exe
 installer/output/
-
-*.exe
-installer/output/
