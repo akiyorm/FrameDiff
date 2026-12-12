@@ -1,0 +1,17 @@
+### v1.0.0 (2026-12-12) - Initial Release: Multi-Pane Comparison, Playback
+
++ Added: Side-by-Side, Stacked, Tabbed, and draggable Wipe (`W`) comparison modes
++ Added: Native `libmpv` OpenGL rendering pipeline with hardware decoding (`hwdec=auto-safe`) for images and videos
++ Added: Synchronized cursor-centered zoom (25%–800% & Best Fit), normalized panning, and Smart/Auto texture filtering (`P`)
++ Added: Shared timeline transport bar with exact frame stepping (`,` / `.`), variable playback speeds (`0.25x`–`2.0x`), scrub preview, and mute toggle (`M`)
++ Added: Multi-source ingestion via drag-and-drop, CLI arguments, file picker, and `Ctrl+V` clipboard image/file paste
++ Added: Media Properties overlay (`I`), Keyboard Shortcuts modal (`?` / `F1`), and pane context menu (`Reveal in Explorer`, `Close Others`)
++ Added: Ten-color monochrome UI theme with embedded `Inter` / `InterDisplay` fonts and crisp 1px DPI-aware dividers
+---
++ Changed: Replaced initial file placeholders with live `libmpv` OpenGL framebuffer rendering
++ Changed: Configured videos to open paused and muted by default while holding the final frame on shorter clips
++ Changed: Deferred `Close Others` execution until the next frame update to prevent active render callback conflicts
++ Changed: Automatically released hidden tab GPU decoders and framebuffers while preserving clip metadata
+---
+- Removed: Default window and popup drop shadows in favor of flat 1px physical-pixel borders
+- Removed: Temporary clipboard PNG files automatically when their corresponding panes are closed
