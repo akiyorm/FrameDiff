@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon/PNG/Icon2.png" alt="FrameDiff logo" width="96">
+  <img src="assets/icon/PNG/Icon2.png" alt="FrameDiff logo" width="128">
 </p>
 
 # FrameDiff
@@ -8,7 +8,9 @@ FrameDiff is a Windows app for visually comparing images and videos. Use it to r
 
 ## Preview
 
-![FrameDiff comparing Grand Teton and Yosemite side by side at 76% zoom](assets/screenshots/framediff-preview.jpg)
+![FrameDiff comparing two JPEG images (Grand Teton and Yosemite) side by side at 76% zoom](assets/screenshots/framediff-preview.jpg)
+
+The screenshot above shows two JPEG photos—the same side-by-side, stacked, and wipe comparison tools also work for videos with synchronized playback and frame-by-frame stepping.
 
 Public domain photos by M. Nall (National Park Service) and Ted Wakabayashi. [Grand Teton](https://commons.wikimedia.org/wiki/File:Snake_River_Overlook_(54485399761).jpg) · [Yosemite](https://commons.wikimedia.org/wiki/File:Tunnel_view,_Yosemite.jpg)
 
