@@ -19,7 +19,8 @@ The screenshot above shows two JPEG photos—the same side-by-side, stacked, and
 - Plays and seeks through videos on a shared timeline. You can also step through frames, change playback speed, or mute audio.
 - Shows media details such as resolution, frame rate, and codec.
 
-Common image formats include PNG, JPEG, WebP, AVIF, BMP, and TIFF. Common video formats include MP4, MKV, WebM, MOV, and AVI. Video hardware decoding is used when supported.
+Common image formats include PNG, JPEG, WebP, AVIF, BMP, and TIFF.
+Common video formats include MP4, MKV, WebM, MOV, and AVI. Video hardware decoding is used when supported.
 
 ## Limits
 
