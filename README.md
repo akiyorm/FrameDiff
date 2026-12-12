@@ -12,8 +12,6 @@ FrameDiff is a Windows app for visually comparing images and videos. Use it to r
 
 The screenshot above shows two JPEG photos—the same side-by-side, stacked, and wipe comparison tools also work for videos with synchronized playback and frame-by-frame stepping.
 
-Public domain photos by M. Nall (National Park Service) and Ted Wakabayashi. [Grand Teton](https://commons.wikimedia.org/wiki/File:Snake_River_Overlook_(54485399761).jpg) · [Yosemite](https://commons.wikimedia.org/wiki/File:Tunnel_view,_Yosemite.jpg)
-
 ## What it does
 
 - Shows multiple files side by side, stacked, or in tabs. Wipe mode lets you drag a divider between two files.
